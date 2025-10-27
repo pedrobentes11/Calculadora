@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Calculadora</title>
+  </head>
+
+  <body>
+    <div class="fundo">
+      <h1></h1>
+    </div>
+    <div class="calculadora">
+      <h1>Calculadora</h1>
+      <input type="text" disabled id="display" />
+
+      <table>
+        <tr>
+          <td><button onclick="insertToDisplay('(')">&lpar;</button></td>
+          <td><button onclick="insertToDisplay(')')">&rpar;</button></td>
+          <td><button onclick="insertToDisplay('%')">&percnt;</button></td>
+          <td><button onclick="back()">AC</button></td>
+        </tr>
+        <tr>
+          <td><button onclick="insertToDisplay('7')">7</button></td>
+          <td><button onclick="insertToDisplay('8')">8</button></td>
+          <td><button onclick="insertToDisplay('9')">9</button></td>
+          <td><button onclick="insertToDisplay('/')">&divide;</button></td>
+        </tr>
+        <tr>
+          <td><button onclick="insertToDisplay('4')">4</button></td>
+          <td><button onclick="insertToDisplay('5')">5</button></td>
+          <td><button onclick="insertToDisplay('6')">6</button></td>
+          <td><button onclick="insertToDisplay('*')">&times;</button></td>
+        </tr>
+        <tr>
+          <td><button onclick="insertToDisplay('1')">1</button></td>
+          <td><button onclick="insertToDisplay('2')">2</button></td>
+          <td><button onclick="insertToDisplay('3')">3</button></td>
+          <td><button onclick="insertToDisplay('-')">&minus;</button></td>
+        </tr>
+        <tr>
+          <td><button onclick="insertToDisplay('0')">0</button></td>
+          <td><button onclick="insertToDisplay('.')">&bull;</button></td>
+          <td><button onclick="result()">&equals;</button></td>
+          <td><button onclick="insertToDisplay('+')">&plus;</button></td>
+        </tr>
+      </table>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
